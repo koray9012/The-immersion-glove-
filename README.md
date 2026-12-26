@@ -1,5 +1,5 @@
-                                                     The immersion Glove
-                                                          By Koray
+<p align="center">The immersion Glove</p>                                                
+<p align="center">By Koray</p> 
 
 ![image alt](https://github.com/koray9012/The-immersion-glove-/blob/main/15502.jpg?raw=true)
 
