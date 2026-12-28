@@ -3,11 +3,9 @@
 
 ![image alt](https://github.com/koray9012/The-immersion-glove-/blob/main/15502.jpg?raw=true)
 
-<div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/JqdLgodvivw?rel=0&start=1&end=20" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no" allow="accelerometer *; clipboard-write *; encrypted-media *; gyroscope *; picture-in-picture *; web-share *;" referrerpolicy="strict-origin"></iframe></div>
+A custom-built, motion-controlled ESP32 air mouse glove featuring dynamic haptic feedback, motion-freeze capabilities, and live python telemetry integration designed for PC gaming and heavy weapon control in *Helldivers 2*.
 
 [![Watch video](https://github.com/koray9012/The-immersion-glove-/blob/main/15502.jpg?raw=true)](https://youtu.be/JqdLgodvivw)
-
-A custom-built, motion-controlled ESP32 air mouse glove featuring dynamic haptic feedback, motion-freeze capabilities, and live python telemetry integration designed for PC gaming and heavy weapon control in *Helldivers 2*.
 
 ## Key Features
 
